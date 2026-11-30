@@ -1,14 +1,14 @@
 # Tombili Agent
 
 ## Configuring
-Change the values in `src/config.nim` as needed. 
+Config values are set via enviroment variables
 
 ## Compiling
 ```bash
-nim c -d:release -d:ssl -o:tombili.bin src/main.nim
+SERVER_BASE_URL="http://127.0.0.1:3000" XOR_KEY="asdf" nim c -d:release -d:ssl -o:tombili.bin src/main.nim
 
 # If compiling for Windows from MacOS or Linux:
-nim c -d:release -d:mingw -d:ssl -o:tombili.exe src/main.nim
+SERVER_BASE_URL="http://127.0.0.1:3000" XOR_KEY="asdf" nim c -d:release -d:mingw -d:ssl -o:tombili.exe src/main.nim
 ```
 
 ## Commands
